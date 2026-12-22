@@ -1,0 +1,29 @@
+{
+  "app": {
+    "versione": "1.61.0",
+    "codice": 61,
+    "link": "https://github.com/raulnathan2107-tech/confinivenatori/releases/download/v1.61/Confini_Venatori_Toscana.apk",
+    "note": "Scarica le mappe direttamente dall’app e ricevi l’avviso delle versioni nuove."
+  },
+  "mappe": {
+    "versione": "mappe-1",
+    "file": {
+      "toscana.pmtiles": {
+        "url": "https://github.com/raulnathan2107-tech/confinivenatori/releases/download/mappe-1/toscana.pmtiles",
+        "byte": 225912361
+      },
+      "altitudine.pmtiles": {
+        "url": "https://github.com/raulnathan2107-tech/confinivenatori/releases/download/mappe-1/altitudine.pmtiles",
+        "byte": 266981747
+      },
+      "boschi.pmtiles": {
+        "url": "https://github.com/raulnathan2107-tech/confinivenatori/releases/download/mappe-1/boschi.pmtiles",
+        "byte": 52747299
+      },
+      "strade.pmtiles": {
+        "url": "https://github.com/raulnathan2107-tech/confinivenatori/releases/download/mappe-1/strade.pmtiles",
+        "byte": 26580206
+      }
+    }
+  }
+}

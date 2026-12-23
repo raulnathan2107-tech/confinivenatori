@@ -1,9 +1,9 @@
 {
   "app": {
-    "versione": "1.61.0",
-    "codice": 61,
-    "link": "https://github.com/raulnathan2107-tech/confinivenatori/releases/download/v1.61/Confini_Venatori_Toscana.apk",
-    "note": "Scarica le mappe direttamente dall’app e ricevi l’avviso delle versioni nuove."
+    "versione": "1.63.0",
+    "codice": 63,
+    "link": "https://github.com/raulnathan2107-tech/confinivenatori/releases/download/v1.63/Confini_Venatori_Toscana.apk",
+    "note": "Avvisi in più zone (aziende, centri fauna, valichi, ZPS a gennaio), margine del GPS sempre visibile e cartina al posto del satellite quando manca la rete."
   },
   "mappe": {
     "versione": "mappe-1",
